@@ -87,9 +87,10 @@ export default function HomeLocationGlimpse() {
                       <h4 className="text-xs font-bold text-[#131e34] uppercase tracking-wider">
                         Consultation Hours
                       </h4>
-                      <p className="text-sm text-[#384661] mt-1 font-medium">
-                        {siteData.location.hours}
-                      </p>
+                      <div className="mt-1 text-sm text-[#384661] font-medium leading-relaxed">
+                        <p>Mon – Sat: 9:00 AM – 9:00 PM</p>
+                        <p className="text-xs text-[#9e761b] font-semibold mt-0.5">Sunday: 9:00 AM – 2:00 PM</p>
+                      </div>
                     </div>
                   </div>
 

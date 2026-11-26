@@ -44,7 +44,7 @@ export default function Contact() {
       subtitle: "Direct consultation & scheduling",
       action: siteData.contact.displayPhone,
       href: `tel:${siteData.contact.phone}`,
-      tag: "Available 9:00 AM - 9:00 PM",
+      tag: "Mon–Sat: 9AM–9PM | Sun: 9AM–2PM",
       isWhatsapp: false,
     },
     {
@@ -92,9 +92,9 @@ export default function Contact() {
         image={siteData.pageHeaders.contact.image}
         theme="contact"
         stats={[
-          { label: "Studio Hours", value: "9:00 AM - 9:00 PM" },
-          { label: "Days Open", value: "7 Days/Wk" },
-          { label: "Response Time", value: "< 2 Hours" },
+          { label: "Mon - Sat Hours", value: "9:00 AM - 9:00 PM" },
+          { label: "Sunday Hours", value: "9:00 AM - 2:00 PM" },
+          { label: "Studio Access", value: "7 Days/Wk" },
         ]}
       />
 
@@ -389,10 +389,14 @@ export default function Contact() {
                     />
                   </div>
 
-                  <div className="pt-3 border-t border-[#c49746]/20 flex items-center justify-between">
-                    <div className="flex items-center gap-2 text-xs text-[#5b6a88]">
-                      <Clock className="w-4 h-4 text-[#c49746]" />
-                      <span>Open 7 Days: 9:00 AM - 9:00 PM</span>
+                  <div className="pt-3 border-t border-[#c49746]/20 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="flex items-start sm:items-center gap-2 text-xs text-[#5b6a88]">
+                      <Clock className="w-4 h-4 text-[#c49746] shrink-0 mt-0.5 sm:mt-0" />
+                      <div className="flex flex-col sm:flex-row sm:items-center sm:gap-2 leading-tight">
+                        <span className="font-semibold text-[#131e34]">Mon – Sat: 9:00 AM – 9:00 PM</span>
+                        <span className="hidden sm:inline text-[#c49746]">&bull;</span>
+                        <span className="text-[#9e761b] font-semibold">Sun: 9:00 AM – 2:00 PM</span>
+                      </div>
                     </div>
 
                     <a

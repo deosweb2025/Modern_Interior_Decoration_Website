@@ -44,7 +44,7 @@ export default function Contact() {
       subtitle: "Direct consultation & scheduling",
       action: siteData.contact.displayPhone,
       href: `tel:${siteData.contact.phone}`,
-      tag: "Available 10 AM – 8:30 PM",
+      tag: "Available 9:00 AM - 9:00 PM",
       isWhatsapp: false,
     },
     {
@@ -92,7 +92,7 @@ export default function Contact() {
         image={siteData.pageHeaders.contact.image}
         theme="contact"
         stats={[
-          { label: "Studio Hours", value: "10am - 8:30pm" },
+          { label: "Studio Hours", value: "9:00 AM - 9:00 PM" },
           { label: "Days Open", value: "7 Days/Wk" },
           { label: "Response Time", value: "< 2 Hours" },
         ]}
@@ -126,21 +126,19 @@ export default function Contact() {
                 >
                   {/* Animated Rotating Conic Gold Light Beam Border */}
                   <div
-                    className={`absolute inset-[-150%] animate-border-spin opacity-60 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none transform-gpu ${
-                      card.isWhatsapp
+                    className={`absolute inset-[-150%] animate-border-spin opacity-60 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none transform-gpu ${card.isWhatsapp
                         ? "bg-[conic-gradient(from_0deg,transparent_0_270deg,#25D366_315deg,#6ee7b7_340deg,#ffffff_360deg)]"
                         : "bg-[conic-gradient(from_0deg,transparent_0_270deg,#c49746_315deg,#dfb76c_340deg,#ffffff_360deg)]"
-                    }`}
+                      }`}
                     style={{ animationDelay: `${idx * -1.5}s` }}
                   />
 
                   {/* Base gold/emerald border line */}
                   <div
-                    className={`absolute inset-0 rounded-2xl border transition-colors pointer-events-none ${
-                      card.isWhatsapp
+                    className={`absolute inset-0 rounded-2xl border transition-colors pointer-events-none ${card.isWhatsapp
                         ? "border-[#25D366]/40 group-hover:border-[#25D366]/90"
                         : "border-[#c49746]/45 group-hover:border-[#c49746]/90"
-                    }`}
+                      }`}
                   />
 
                   {/* Card Body: Frosted Crystal Glass Surface */}
@@ -154,16 +152,14 @@ export default function Contact() {
                     <div>
                       {/* Jeweled Medallion Icon */}
                       <div
-                        className={`w-13 h-13 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300 group-hover:scale-110 ${
-                          card.isWhatsapp
+                        className={`w-13 h-13 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center mb-5 transition-all duration-300 group-hover:scale-110 ${card.isWhatsapp
                             ? "bg-gradient-to-b from-white via-[#ecfdf5] to-[#d1fae5] border border-[#25D366]/45 text-[#15803d] shadow-[0_4px_12px_rgba(37,211,102,0.2),inset_0_1px_1px_rgba(255,255,255,1)] group-hover:shadow-[0_4px_16px_rgba(37,211,102,0.35)]"
                             : "bg-gradient-to-b from-white via-[#f7f3eb] to-[#ede4d4] border border-[#c49746]/45 text-[#9e761b] shadow-[0_4px_12px_rgba(196,151,70,0.16),inset_0_1px_1px_rgba(255,255,255,1)] group-hover:shadow-[0_4px_16px_rgba(196,151,70,0.3)]"
-                        }`}
+                          }`}
                       >
                         <Icon
-                          className={`w-6 h-6 ${
-                            card.isWhatsapp ? "text-[#25D366] fill-[#25D366]" : "stroke-[1.8] text-[#c49746]"
-                          }`}
+                          className={`w-6 h-6 ${card.isWhatsapp ? "text-[#25D366] fill-[#25D366]" : "stroke-[1.8] text-[#c49746]"
+                            }`}
                         />
                       </div>
 
@@ -177,13 +173,12 @@ export default function Contact() {
                         href={card.href}
                         target={card.external ? "_blank" : undefined}
                         rel={card.external ? "noopener noreferrer" : undefined}
-                        className={`mt-4 block font-heading font-bold transition-colors ${
-                          card.id === "email"
+                        className={`mt-4 block font-heading font-bold transition-colors ${card.id === "email"
                             ? "text-sm break-all text-[#131e34] hover:text-[#c49746]"
                             : card.isWhatsapp
-                            ? "text-lg text-[#15803d] hover:underline"
-                            : "text-lg text-[#131e34] hover:text-[#c49746]"
-                        }`}
+                              ? "text-lg text-[#15803d] hover:underline"
+                              : "text-lg text-[#131e34] hover:text-[#c49746]"
+                          }`}
                       >
                         {card.action}
                       </a>
@@ -202,9 +197,8 @@ export default function Contact() {
                         </a>
                       ) : (
                         <span
-                          className={`text-[10px] block font-bold ${
-                            card.isWhatsapp ? "text-[#15803d]" : "text-[#9e761b]"
-                          }`}
+                          className={`text-[10px] block font-bold ${card.isWhatsapp ? "text-[#15803d]" : "text-[#9e761b]"
+                            }`}
                         >
                           {card.tag}
                         </span>
@@ -398,7 +392,7 @@ export default function Contact() {
                   <div className="pt-3 border-t border-[#c49746]/20 flex items-center justify-between">
                     <div className="flex items-center gap-2 text-xs text-[#5b6a88]">
                       <Clock className="w-4 h-4 text-[#c49746]" />
-                      <span>Open 7 Days: 10:00 AM – 8:30 PM</span>
+                      <span>Open 7 Days: 9:00 AM - 9:00 PM</span>
                     </div>
 
                     <a

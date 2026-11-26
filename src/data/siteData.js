@@ -29,7 +29,7 @@ export const siteData = {
     fullAddress: "203 Bidhan Park, Landmark: Near Swimming Pool, Kolkata, West Bengal - 700090",
     mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14731.543415174092!2d88.3755!3d22.6508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89d3810d738f7%3A0x632551a1bc3ef40b!2sBidhan%20Park%2C%20Baranagar%2C%20Kolkata%2C%20West%20Bengal%20700090!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
     googleMapsDirections: "https://maps.google.com/?q=203+Bidhan+Park+Kolkata+West+Bengal+700090",
-    hours: "Monday – Sunday: 10:00 AM – 8:30 PM",
+    hours: "Monday - Sunday: 9:00 AM - 9:00 PM",
   },
 
   navigation: [

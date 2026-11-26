@@ -203,7 +203,7 @@ export default function PageHeader({
                     {/* Top Specular Crystal Hairline */}
                     <div className="absolute top-0 left-3 right-3 h-[1px] bg-gradient-to-r from-transparent via-white to-transparent pointer-events-none" />
 
-                    <span className="text-xl sm:text-2xl font-extrabold tracking-tight bg-gradient-to-r from-[#9e761b] via-[#c49746] to-[#9e761b] bg-clip-text text-transparent drop-shadow-[0_1px_1px_rgba(255,255,255,0.8)]">
+                    <span className="text-lg sm:text-2xl font-extrabold tracking-tight bg-gradient-to-r from-[#9e761b] via-[#c49746] to-[#9e761b] bg-clip-text text-transparent drop-shadow-[0_1px_1px_rgba(255,255,255,0.8)] whitespace-nowrap">
                       {item.value}
                     </span>
                     <span className="text-[10px] sm:text-[11px] text-[#131e34] tracking-widest uppercase font-bold mt-0.5">
